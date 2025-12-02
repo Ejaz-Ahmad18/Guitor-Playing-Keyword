@@ -1,0 +1,24 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+}
+html,
+body {
+     height: 100%;
+     width: 100%;
+}
+body{
+    background-color: dodgerblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    background-color: darkgoldenrod;
+    border-radius: 15px;
+    font-size: 200px;
+    padding: 20px 40px;
+    font-family: monospace;
+}
